@@ -16,14 +16,14 @@ Most free apps pay for themselves with your attention and your data. These don't
 - **No tracking.** No analytics, no crash reporters, no third-party SDKs that phone home.
 - **No accounts.** Open the app and use it.
 - **Your data stays on your Mac.** Saves and settings live in your user folder and nowhere else.
-- **Native and small.** Written in Swift for macOS, universal for Apple Silicon and Intel, a few megabytes each.
+- **Native and small.** Written in Swift for macOS, universal for Apple Silicon and Intel, a few megabytes each. (Kaizen Player is the exception: Apple Silicon only, about 17 MB.)
 - **Free.** No trials, no paid tiers, no locked features.
 
 Read the full [privacy policy](PRIVACY.md).
 
 ## Apps
 
-Every app runs on macOS 14 Sonoma or newer, natively on both Apple Silicon and Intel Macs.
+Every app runs on macOS 14 Sonoma or newer, natively on both Apple Silicon and Intel Macs. The one exception is Kaizen Player, which needs macOS 26 Tahoe on an Apple Silicon Mac.
 
 ### Games
 
@@ -40,6 +40,12 @@ Every app runs on macOS 14 Sonoma or newer, natively on both Apple Silicon and I
 | <img src="apps/kaizen-disk-map/icon.png" width="48" alt=""> | **[Kaizen Disk Map](#kaizen-disk-map)** | See what's filling your disk as a map, and clear caches and developer leftovers safely. Everything goes to the Bin first. | [**v1.0**](../../releases/tag/kaizen-disk-map-v1.0) |
 | <img src="apps/kaizen-port-manager/icon.png" width="48" alt=""> | **[Kaizen Port Manager](#kaizen-port-manager)** | A menu bar app for developers: every server running on your Mac, with Open and Kill buttons | [**v1.0**](../../releases/tag/kaizen-port-manager-v1.0) |
 
+### Media
+
+| | App | What it is | Download |
+|---|---|---|---|
+| <img src="apps/kaizen-player/icon.png" width="48" alt=""> | **[Kaizen Player](#kaizen-player)** | A video and music player that plays almost any file: MKV, WebM, AVI, FLAC, Opus, HEVC, AV1 and more. Equalizer, lossless output, subtitles, playlists. | [**v1.1**](../../releases/tag/kaizen-player-v1.1) |
+
 <p><img src="apps/runway/home.png" width="816" alt="Runway home screen"></p>
 <p>
   <img src="apps/kaizen-chess/game.png" width="400" alt="Kaizen Chess">
@@ -48,6 +54,10 @@ Every app runs on macOS 14 Sonoma or newer, natively on both Apple Silicon and I
 <p>
   <img src="apps/kaizen-disk-map/map.png" width="400" alt="Kaizen Disk Map">
   <img src="apps/kaizen-port-manager/popover.png" width="230" alt="Kaizen Port Manager">
+</p>
+<p>
+  <img src="apps/kaizen-player/playing.png" width="400" alt="Kaizen Player playing a video">
+  <img src="apps/kaizen-player/equalizer.png" width="400" alt="Kaizen Player equalizer">
 </p>
 
 More apps are coming. To get a notification when they land, click **Watch → Custom → Releases** at the top of this page.
@@ -224,6 +234,41 @@ It has no Dock icon. After you open it, look for the Kaizen ring in the menu bar
 
 ---
 
+## Kaizen Player
+
+**Plays anything. Drop it here.** A video and music player for your Mac that opens almost any file, decodes on the GPU when your Mac can, and keeps the controls out of the way.
+
+<p>
+  <img src="apps/kaizen-player/playing.png" width="400" alt="Playing a video">
+  <img src="apps/kaizen-player/equalizer.png" width="400" alt="The equalizer">
+</p>
+<p><img src="apps/kaizen-player/home.png" width="816" alt="The home screen"></p>
+
+### What's inside
+
+- **Plays almost anything.** MKV, WebM, AVI, TS, WMV, FLV, MOV and MPG video; FLAC, Opus, ALAC, WMA, MP3 and WAV audio. HEVC, H.264 and VP9 use the Mac's video hardware; AV1 and older formats decode in software.
+- **Equalizer.** Ten bands, a preamp and 15 presets, plus a night mode that evens out loud and quiet parts and a boost up to 200% volume.
+- **Lossless output.** Audio keeps the file's own sample rate, and the app switches your Mac's output to match (for example 96 kHz for a 24-bit/96 kHz FLAC), then switches it back.
+- **Subtitles.** Built-in and `.srt` files next to the video, loaded automatically, with a delay control. Picture subtitles (PGS) are supported but less tested.
+- **Pick up where you left off.** It remembers your position in every file, and queues the other files in the same folder.
+- **Playlist, shuffle and repeat.** Drag to reorder.
+- **Seek bar with previews.** Hover for a thumbnail and chapters. Set an A-B loop, step frame by frame, take screenshots.
+- **Trackpad and keyboard.** Scrub and change volume with the trackpad. Press **?** to see every shortcut. Media keys and Now Playing work.
+- **Music mode** with the cover art blurred behind the track, picture-in-picture, float on top, and open a link (https, HLS, rtsp).
+- **Apple Music and Spotify.** They can't play inside another app, so Kaizen Player shows what's playing in them, controls them, and can run their sound through its equalizer. macOS asks for permission the first time.
+
+### Install
+
+1. Download **Kaizen-Player-1.1.dmg** from the [release page](../../releases/tag/kaizen-player-v1.1) and open it.
+2. Drag **Kaizen Player** onto **Applications**.
+3. Open it the first time as described in [How to install](#how-to-install).
+
+**Needs** macOS 26 Tahoe and a Mac with Apple Silicon (M1 or newer). It is not built for Intel Macs.
+
+Video and audio are decoded with [FFmpeg](https://ffmpeg.org), which is bundled inside the app, so nothing else needs installing.
+
+---
+
 ## How to install
 
 Our apps are not on the Mac App Store and are not notarized by Apple, so macOS asks you to confirm the first time you open one. It takes about a minute, once per app.
@@ -288,10 +333,10 @@ Apple shows that step for every app that isn't notarized through its paid develo
 Download our apps only from this page, because copies on other sites could have been changed. If you want to be sure your file is ours, compare its checksum with the one on the release.
 
 **Which Macs does it run on?**
-Each release says which macOS version it needs. All of the apps here need macOS 14 Sonoma or newer and run natively on both Apple Silicon and Intel Macs.
+Each release says which macOS version it needs. All of the apps here need macOS 14 Sonoma or newer and run natively on both Apple Silicon and Intel Macs, except Kaizen Player, which needs macOS 26 Tahoe and an Apple Silicon Mac.
 
 **Do I need an account or the internet?**
-No. None of the apps here connect to the internet.
+No account for any of them. None of the apps connect to the internet on their own. Kaizen Player reaches the internet only when you ask it to open a link, and to show Spotify's cover art if you use its Spotify screen.
 
 **Where are the Android apps?**
 In [kaizen-android-apps](https://github.com/kaizen-digital/kaizen-android-apps).
