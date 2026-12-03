@@ -6,6 +6,10 @@ Made by [Kaizen Digital Media](https://kaizendigitalmedia.co.in), a design and s
 
 [Website](https://kaizendigitalmedia.co.in) · [Download apps](../../releases) · [How to install](#how-to-install) · [Privacy](PRIVACY.md) · [Report a bug](../../issues/new/choose)
 
+**New: [Kaizen Player](#kaizen-player)**, a free, open-source video and music player for your Mac. Plays MKV, WebM, FLAC and almost anything else VLC does, with an equalizer and lossless output.
+
+<p><img src="apps/kaizen-player/demo.gif" width="816" alt="Kaizen Player playing a video"></p>
+
 ---
 
 ## Why these apps
@@ -60,7 +64,7 @@ Every app runs on macOS 14 Sonoma or newer, natively on both Apple Silicon and I
   <img src="apps/kaizen-player/equalizer.png" width="400" alt="Kaizen Player equalizer">
 </p>
 
-More apps are coming. To get a notification when they land, click **Watch → Custom → Releases** at the top of this page.
+More apps are coming. To get a notification when they land, click **Watch → Custom → Releases** at the top of this page. If you like the apps, a **star** at the top of this page helps other people find them.
 
 Every release on the [Releases](../../releases) page has:
 
