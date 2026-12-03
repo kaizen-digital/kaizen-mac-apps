@@ -267,6 +267,8 @@ It has no Dock icon. After you open it, look for the Kaizen ring in the menu bar
 
 Video and audio are decoded with [FFmpeg](https://ffmpeg.org), which is bundled inside the app, so nothing else needs installing.
 
+**Source code.** Kaizen Player is open source under the [GPL v3](apps/kaizen-player/LICENSE). The code is in [apps/kaizen-player/source](apps/kaizen-player/source), with [build steps](apps/kaizen-player/source/BUILDING.md) and a [list of the libraries inside the app](apps/kaizen-player/NOTICE.md).
+
 ---
 
 ## How to install
@@ -362,4 +364,4 @@ Need a website, store or app for your business? [Get in touch](https://kaizendig
 
 ---
 
-© 2026 Kaizen Digital Media. The apps are free to download, install and use. Please don't re-upload them elsewhere. Link to this page instead, so people always get the real, latest version.
+© 2026 Kaizen Digital Media. The apps are free to download, install and use. Please don't re-upload them elsewhere (Kaizen Player is open source under the GPL v3, so its code can be shared under that licence). Link to this page instead, so people always get the real, latest version.
