@@ -1,0 +1,5 @@
+# DMGs go on the Releases page, not in the repo
+*.dmg
+*.zip
+*.app
+.DS_Store

@@ -1,0 +1,34 @@
+name: Bug report
+description: Something in one of the apps isn't working.
+labels: [bug]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App and version
+      description: In the app, choose the app name in the menu bar, then About. Or check the release you downloaded.
+      placeholder: e.g. Runway 1.3
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Mac and macOS version
+      placeholder: e.g. MacBook Air M2, macOS 15.2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
