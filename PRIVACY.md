@@ -17,11 +17,11 @@ We don't collect your data. Our Mac apps have no ads, no analytics, no tracking 
 
 ## Data on your Mac
 
-Apps save things like game progress and settings in your user folder, usually `~/Library/Application Support/<App name>/` and the app's preferences. Nothing leaves your Mac. Deleting that folder removes it.
+Apps save things like game progress, settings and (for Kaizen Disk Map) a history of what you moved to the Bin, in your user folder, usually `~/Library/Application Support/<App name>/` and the app's preferences. Nothing leaves your Mac. Deleting that folder removes it.
 
 ## When an app uses the internet
 
-Runway works fully offline and makes no network connections. If a future app needs the internet for a feature, it will connect only to the service that feature needs, its release notes will say which, and nothing will be sent to Kaizen. We don't run a server that receives your activity.
+None of the apps here connect to the internet. Kaizen Port Manager connects only to servers running on your own Mac (`localhost`), to check which ones answer in a browser. Kaizen Disk Map reads file sizes to draw its map and never uploads anything. If a future app needs the internet for a feature, it will connect only to the service that feature needs, its release notes will say which, and nothing will be sent to Kaizen. We don't run a server that receives your activity.
 
 ## Children
 
